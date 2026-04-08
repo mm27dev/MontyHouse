@@ -1,0 +1,16 @@
+LotArea,Bedrooms,Bathrooms,GarageSpaces,YearBuilt,Location,Condition,SalePrice
+8000,3,2,2,2005,Suburb,Good,250000
+9500,4,3,2,2010,Suburb,Excellent,320000
+6000,2,1,1,1995,City,Fair,180000
+12000,5,4,3,2018,Suburb,Excellent,450000
+7000,3,2,2,2000,City,Good,230000
+8500,3,2,2,2007,Suburb,Good,270000
+9000,4,3,2,2012,Suburb,Excellent,350000
+6500,2,1,1,1990,City,Fair,170000
+11000,4,3,3,2015,Suburb,Excellent,400000
+7500,3,2,2,2003,City,Good,240000
+8200,3,2,2,2006,Suburb,Good,260000
+9700,4,3,2,2011,Suburb,Excellent,330000
+5800,2,1,1,1985,City,Poor,150000
+13000,5,4,3,2020,Suburb,Excellent,480000
+7200,3,2,2,2002,City,Good,235000
